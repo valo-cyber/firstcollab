@@ -6,6 +6,8 @@ header{
     background-color: #0c1d66;
     color: white;
     padding: 10px 0;
+    /* position: fixed;
+    z-index: 1000; */
 }
 nav{
     display: flex;
@@ -36,21 +38,33 @@ nav ul li{
     margin: 0 10px;
 }
 .herosection{
-    background-image: url(./images/phoneimg.jpeg);
-    background-repeat: no-repeat;
+    background:
+    linear-gradient(rgba(45, 32, 32, 0.7), rgba(0, 0, 0, 0.7)),
+    url(./images/phoneimg.jpeg) no-repeat center center/cover;
+    /* background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
-    background-color: wheat;
+    background-color: wheat; */
     height: 100vh;
     padding: 50px;
+    color: white;
+    text-align: center;
+}
+.button1{
+    padding: 20px;
 }
 button{
     padding: 7px;
     border: 1px;
     border-radius: 7px;
     background-color: rgb(191, 191, 172);
+    
 }
 .demo{
     background-color: black;
     color: white;
+}
+.herosection p{
+    width: 90vh;  
+    margin: 0 auto;   
 }
