@@ -40,15 +40,19 @@ nav ul li{
 .herosection{
     background:
     linear-gradient(rgba(45, 32, 32, 0.7), rgba(0, 0, 0, 0.7)),
-    url(./images/phoneimg.jpeg) no-repeat center center/cover;
+    url(./images/gitimg.png) no-repeat center center/cover;
     /* background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
     background-color: wheat; */
     height: 100vh;
-    padding: 50px;
+    /* padding: 50px; */
     color: white;
+    display: flex;
+    flex-direction: column;
     text-align: center;
+    align-items: center;
+    justify-content: center;
 }
 .button1{
     padding: 20px;
